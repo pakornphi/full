@@ -55,7 +55,6 @@ body {
       }
     }
 
-    /* Media Query สำหรับ Mobile */
     @media (max-width: 480px) {
       .container {
         width: 90%;
