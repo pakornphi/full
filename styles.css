@@ -1,0 +1,63 @@
+body {
+  background-color: #f4f4f4;
+}
+
+.contain{
+    text-align: center;
+}
+
+.containerbox {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; 
+    gap: 30px;
+}
+
+.container{
+    width: 250px;
+    background-color: #fff;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: 2px solid #000;
+    border-radius: 2%;
+}
+
+.containimage {
+    display: flex;
+    background-color: antiquewhite;
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+}
+
+.containmid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.containdown{
+    display: flex;
+    background-color: hsl(183, 97%, 51%);
+    height: 150px;
+    align-items: center;
+    justify-content: center;
+}
+
+    @media (max-width: 768px) or (max-width: 1024px) {
+      .container {
+        width: 45%;
+      }
+    }
+
+    /* Media Query สำหรับ Mobile */
+    @media (max-width: 480px) {
+      .container {
+        width: 90%;
+      }
+    }
